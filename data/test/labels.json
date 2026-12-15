@@ -1,0 +1,283 @@
+{
+ "XC001": {
+  "suspicious": true,
+  "typologies": {
+   "structuring": [
+    "XT00028",
+    "XT00029",
+    "XT00030",
+    "XT00031",
+    "XT00032"
+   ]
+  }
+ },
+ "XC002": {
+  "suspicious": true,
+  "typologies": {
+   "rapid_movement": [
+    "XT00057",
+    "XT00058",
+    "XT00059",
+    "XT00060",
+    "XT00061",
+    "XT00062",
+    "XT00063"
+   ]
+  }
+ },
+ "XC003": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC004": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC005": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC006": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC007": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC008": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC009": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC010": {
+  "suspicious": true,
+  "typologies": {
+   "watchlist_match": [
+    "WL-006"
+   ]
+  }
+ },
+ "XC011": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC012": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC013": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC014": {
+  "suspicious": true,
+  "typologies": {
+   "profile_mismatch": [
+    "XT00377",
+    "XT00378",
+    "XT00379"
+   ]
+  }
+ },
+ "XC015": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC016": {
+  "suspicious": true,
+  "typologies": {
+   "high_risk_geo": [
+    "XT00427",
+    "XT00428",
+    "XT00429"
+   ]
+  }
+ },
+ "XC017": {
+  "suspicious": true,
+  "typologies": {
+   "structuring": [
+    "XT00459",
+    "XT00460",
+    "XT00461",
+    "XT00462",
+    "XT00463"
+   ],
+   "high_risk_geo": [
+    "XT00464",
+    "XT00465"
+   ]
+  }
+ },
+ "XC018": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC019": {
+  "suspicious": true,
+  "typologies": {
+   "rapid_movement": [
+    "XT00515",
+    "XT00516",
+    "XT00517",
+    "XT00518",
+    "XT00519",
+    "XT00520"
+   ]
+  }
+ },
+ "XC020": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC021": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC022": {
+  "suspicious": true,
+  "typologies": {
+   "watchlist_match": [
+    "WL-002"
+   ]
+  }
+ },
+ "XC023": {
+  "suspicious": true,
+  "typologies": {
+   "profile_mismatch": [
+    "XT00630",
+    "XT00631",
+    "XT00632"
+   ]
+  }
+ },
+ "XC024": {
+  "suspicious": true,
+  "typologies": {
+   "high_risk_geo": [
+    "XT00658",
+    "XT00659",
+    "XT00660"
+   ],
+   "rapid_movement": [
+    "XT00661",
+    "XT00662",
+    "XT00663",
+    "XT00664",
+    "XT00665"
+   ]
+  }
+ },
+ "XC025": {
+  "suspicious": true,
+  "typologies": {
+   "structuring": [
+    "XT00689",
+    "XT00690",
+    "XT00691",
+    "XT00692"
+   ]
+  }
+ },
+ "XC026": {
+  "suspicious": true,
+  "typologies": {
+   "rapid_movement": [
+    "XT00719",
+    "XT00720",
+    "XT00721",
+    "XT00722"
+   ]
+  }
+ },
+ "XC027": {
+  "suspicious": true,
+  "typologies": {
+   "watchlist_match": [
+    "WL-003"
+   ],
+   "profile_mismatch": [
+    "XT00745",
+    "XT00746",
+    "XT00747"
+   ]
+  }
+ },
+ "XC028": {
+  "suspicious": true,
+  "typologies": {
+   "profile_mismatch": [
+    "XT00774",
+    "XT00775",
+    "XT00776"
+   ]
+  }
+ },
+ "XC029": {
+  "suspicious": true,
+  "typologies": {
+   "high_risk_geo": [
+    "XT00803",
+    "XT00804",
+    "XT00805"
+   ]
+  }
+ },
+ "XC030": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC031": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC032": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC033": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC034": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC035": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC036": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC037": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC038": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC039": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "XC040": {
+  "suspicious": true,
+  "typologies": {
+   "structuring": [
+    "XT01091",
+    "XT01092",
+    "XT01093",
+    "XT01094",
+    "XT01095"
+   ]
+  }
+ }
+}

@@ -1,0 +1,286 @@
+{
+ "DC001": {
+  "suspicious": true,
+  "typologies": {
+   "structuring": [
+    "DT00025",
+    "DT00026",
+    "DT00027",
+    "DT00028",
+    "DT00029",
+    "DT00030",
+    "DT00031"
+   ]
+  }
+ },
+ "DC002": {
+  "suspicious": true,
+  "typologies": {
+   "rapid_movement": [
+    "DT00056",
+    "DT00057",
+    "DT00058",
+    "DT00059",
+    "DT00060",
+    "DT00061",
+    "DT00062"
+   ]
+  }
+ },
+ "DC003": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC004": {
+  "suspicious": true,
+  "typologies": {
+   "watchlist_match": [
+    "WL-002"
+   ],
+   "rapid_movement": [
+    "DT00115",
+    "DT00116",
+    "DT00117",
+    "DT00118",
+    "DT00119",
+    "DT00120"
+   ]
+  }
+ },
+ "DC005": {
+  "suspicious": true,
+  "typologies": {
+   "profile_mismatch": [
+    "DT00147",
+    "DT00148",
+    "DT00149"
+   ]
+  }
+ },
+ "DC006": {
+  "suspicious": true,
+  "typologies": {
+   "high_risk_geo": [
+    "DT00179",
+    "DT00180",
+    "DT00181"
+   ]
+  }
+ },
+ "DC007": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC008": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC009": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC010": {
+  "suspicious": true,
+  "typologies": {
+   "structuring": [
+    "DT00287",
+    "DT00288",
+    "DT00289",
+    "DT00290",
+    "DT00291",
+    "DT00292",
+    "DT00293"
+   ],
+   "profile_mismatch": [
+    "DT00294",
+    "DT00295",
+    "DT00296"
+   ]
+  }
+ },
+ "DC011": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC012": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC013": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC014": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC015": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC016": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC017": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC018": {
+  "suspicious": true,
+  "typologies": {
+   "rapid_movement": [
+    "DT00492",
+    "DT00493",
+    "DT00494",
+    "DT00495",
+    "DT00496"
+   ]
+  }
+ },
+ "DC019": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC020": {
+  "suspicious": true,
+  "typologies": {
+   "watchlist_match": [
+    "WL-009"
+   ]
+  }
+ },
+ "DC021": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC022": {
+  "suspicious": true,
+  "typologies": {
+   "profile_mismatch": [
+    "DT00606",
+    "DT00607",
+    "DT00608"
+   ]
+  }
+ },
+ "DC023": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC024": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC025": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC026": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC027": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC028": {
+  "suspicious": true,
+  "typologies": {
+   "high_risk_geo": [
+    "DT00776",
+    "DT00777"
+   ]
+  }
+ },
+ "DC029": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC030": {
+  "suspicious": true,
+  "typologies": {
+   "structuring": [
+    "DT00835",
+    "DT00836",
+    "DT00837",
+    "DT00838",
+    "DT00839",
+    "DT00840",
+    "DT00841"
+   ]
+  }
+ },
+ "DC031": {
+  "suspicious": true,
+  "typologies": {
+   "rapid_movement": [
+    "DT00865",
+    "DT00866",
+    "DT00867",
+    "DT00868",
+    "DT00869"
+   ]
+  }
+ },
+ "DC032": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC033": {
+  "suspicious": true,
+  "typologies": {
+   "watchlist_match": [
+    "WL-003"
+   ]
+  }
+ },
+ "DC034": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC035": {
+  "suspicious": true,
+  "typologies": {
+   "profile_mismatch": [
+    "DT00974",
+    "DT00975",
+    "DT00976"
+   ]
+  }
+ },
+ "DC036": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC037": {
+  "suspicious": false,
+  "typologies": {}
+ },
+ "DC038": {
+  "suspicious": true,
+  "typologies": {
+   "high_risk_geo": [
+    "DT01052",
+    "DT01053",
+    "DT01054"
+   ]
+  }
+ },
+ "DC039": {
+  "suspicious": true,
+  "typologies": {
+   "structuring": [
+    "DT01079",
+    "DT01080",
+    "DT01081",
+    "DT01082",
+    "DT01083"
+   ]
+  }
+ },
+ "DC040": {
+  "suspicious": false,
+  "typologies": {}
+ }
+}
